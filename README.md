@@ -49,7 +49,7 @@ The app is now functional end-to-end using real APIs and AI automation.
 
 | Overview | Itinerary | Flights |
 |---------|-----------|----------|
-| ![](assests\screenshots\home.png) | ![](assets\screenshots\itinerary.png) | ![FlightsTab](assets\screenshots\flights.png) |
+| ![HomePage](home.png) | ![ItineraryTab](assets\screenshots\itinerary.png) | ![FlightsTab](assets\screenshots\flights.png) |
 
 | Weather | PDF Export 
 |----------|------------
