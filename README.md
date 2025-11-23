@@ -49,11 +49,11 @@ The app is now functional end-to-end using real APIs and AI automation.
 
 | Overview | Itinerary | Flights |
 |---------|-----------|----------|
-| ![](assets/screenshots/home.png) | ![](assets/screenshots/itinerary.png) | ![](assets/screenshots/flights.png) |
+| ![]([assets/screenshots](https://github.com/Decadent-tech/ai-travel-planner/blob/main/assests/screenshots/home.png) | ![]([assets/screenshots](https://github.com/Decadent-tech/ai-travel-planner/blob/main/assests/screenshots/itinerary.png) | ![]([assets/screenshots](https://github.com/Decadent-tech/ai-travel-planner/blob/main/assests/screenshots/flights.png) |
 
 | Weather | PDF Export 
 |----------|------------
-| ![](assets/screenshots/weather.png) | ![](assets/screenshots/pdf.png) 
+| ![]([assets/screenshots](https://github.com/Decadent-tech/ai-travel-planner/blob/main/assests/screenshots/weather.png) | ![]([assets/screenshots](https://github.com/Decadent-tech/ai-travel-planner/blob/main/assests/screenshots/pdf.png) 
 
 ---
 
