@@ -45,7 +45,7 @@ The app is now functional end-to-end using real APIs and AI automation.
 ---
 
 ## 🖼 Screenshots & UI
-(Add screenshots inside `assets/screenshots/` and update paths accordingly)
+
 
 | Overview | Itinerary | Flights |
 |---------|-----------|----------|
