@@ -111,7 +111,7 @@ OPENAI_API_KEY=your_key
 This was a challenging yet exciting build combining **AI + real APIs + modern UI**.
 Huge thanks to mentors, docs & experimentation 💪
 Repo link below — feedback welcome!
-
+https://github.com/Decadent-tech/ai-travel-planner
 ---
 
 ## 📄 License
