@@ -1,0 +1,7 @@
+python-dotenv
+requests
+geopy
+streamlit
+openai
+reportlab
+amadeus
