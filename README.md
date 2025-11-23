@@ -53,7 +53,7 @@ The app is now functional end-to-end using real APIs and AI automation.
 ![alt text](image.png)
 | Weather | PDF Export 
 |----------|------------
-| ![](assets/screenshots/weather.png) | ![](assets/screenshots/pdf.png) 
+| ![]([assets/screenshots](https://github.com/Decadent-tech/ai-travel-planner/blob/main/assests/screenshots/weather.png) | ![]([assets/screenshots](https://github.com/Decadent-tech/ai-travel-planner/blob/main/assests/screenshots/pdf.png) 
 
 ---
 
